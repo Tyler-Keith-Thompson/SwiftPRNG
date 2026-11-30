@@ -243,7 +243,7 @@ TEST_TARGETS = [
     ("DistributionsTests", ["Distributions", "Generators", "Sampling", TEST_SUPPORT, "swift-property-based/PropertyBased"]),
     ("SeedDiscoveryTests", ["SeedDiscovery", "Generators", TEST_SUPPORT, "swift-property-based/PropertyBased"]),
     ("SeedTreesTests", ["SeedTrees", "Distributions", "Generators", "SeedDiscovery", TEST_SUPPORT, "swift-property-based/PropertyBased"]),
-    (f"{PROJECT}Tests", [PROJECT]),
+    (f"{PROJECT}Tests", [PROJECT, "swift-property-based/PropertyBased"]),
 ]
 
 # Executables a test target runs as child processes, by test target name, each by name from

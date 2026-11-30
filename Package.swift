@@ -54,7 +54,7 @@ let targets: [Target] = [
     .testTarget(name: "DistributionsTests", dependencies: ["Distributions", "Generators", "Sampling", "SwiftPRNGTestSupport", .product(name: "PropertyBased", package: "swift-property-based")], exclude: testExcludes(bazelFiles, wasi: ["DistributionsExitTests.swift"])),
     .testTarget(name: "SeedDiscoveryTests", dependencies: ["SeedDiscovery", "Generators", "SwiftPRNGTestSupport", .product(name: "PropertyBased", package: "swift-property-based")], exclude: testExcludes(bazelFiles, wasi: ["ConcurrentSeedSearchExitTests.swift"])),
     .testTarget(name: "SeedTreesTests", dependencies: ["SeedTrees", "Distributions", "Generators", "SeedDiscovery", "SwiftPRNGTestSupport", .product(name: "PropertyBased", package: "swift-property-based")], exclude: testExcludes(bazelFiles, wasi: [])),
-    .testTarget(name: "SwiftPRNGTests", dependencies: ["SwiftPRNG"], exclude: testExcludes(bazelFiles, wasi: [])),
+    .testTarget(name: "SwiftPRNGTests", dependencies: ["SwiftPRNG", .product(name: "PropertyBased", package: "swift-property-based")], exclude: testExcludes(bazelFiles, wasi: [])),
 ]
 
 let package = Package(

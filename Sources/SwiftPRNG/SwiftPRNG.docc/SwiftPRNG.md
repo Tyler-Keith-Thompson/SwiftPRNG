@@ -41,6 +41,7 @@ let overrides = fitted?.overriddenSeeds  // [["customer", 7]: 33]
 - <doc:NonOverlappingStreams>
 - <doc:UsingSeedTrees>
 - <doc:SearchingSeedsAcrossCores>
+- <doc:SeedingPropertyTests>
 
 ### Modules
 

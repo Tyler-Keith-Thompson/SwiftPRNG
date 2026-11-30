@@ -1,6 +1,7 @@
 // The guides' examples, verbatim, so the articles in Sources/SwiftPRNG/SwiftPRNG.docc cannot drift
 // from the code. Each test names the article its snippet is published in.
 
+import PropertyBased
 import SwiftPRNG
 import Testing
 
@@ -117,5 +118,44 @@ struct GuideExamplesTests {
         var generator = Xoshiro256StarStar(seed: 84_282)
         let draw = generator.uniform()
         #expect(draw > 0.999_99)
+    }
+
+    @Test("SeedingPropertyTests.md: propertyCheck over seeds draws every value through the seeded generator")
+    func seededPropertyCheck() async {
+        let seeds = Generator<UInt64, Shrink.None<UInt64>> { $0.next() }
+        await propertyCheck(input: seeds) { seed in
+            var generator = Xoshiro256StarStar(seed: seed)
+            let lanes = ["north", "south", "east", "west"]
+            let packets = generator.integer(in: 1 ... 20)
+            var delivered: [String] = []
+            for _ in 0 ..< packets {
+                if generator.bernoulli(0.1) { continue }  // dropped
+                delivered.append(generator.element(in: lanes)!)  // lanes isn't empty
+            }
+
+            #expect(delivered.count <= packets)
+            #expect(delivered.allSatisfy { lanes.contains($0) })
+        }
+    }
+
+    @Test("SeedingPropertyTests.md: Gen.always replays a reported seed with the same draws")
+    func replayedSeed() async {
+        let lanes = ["north", "south", "east", "west"]
+        var expected = Xoshiro256StarStar(seed: 9_351_207)
+        let expectedDraws = [
+            String(expected.integer(in: 1 ... 20)),
+            String(expected.bernoulli(0.1)),
+            expected.element(in: lanes) ?? "none",
+        ]
+        var actual: [String] = []
+
+        await propertyCheck(count: 1, input: Gen<UInt64>.always(9_351_207)) { seed in
+            var generator = Xoshiro256StarStar(seed: seed)
+            actual.append(String(generator.integer(in: 1 ... 20)))
+            actual.append(String(generator.bernoulli(0.1)))
+            actual.append(generator.element(in: lanes) ?? "none")
+        }
+
+        #expect(actual == expectedDraws)
     }
 }
