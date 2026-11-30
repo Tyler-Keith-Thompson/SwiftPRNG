@@ -1,0 +1,146 @@
+{
+  "uniform_bits": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingTests/uniformIsTopBits()",
+      "SamplingTests/uniformUpperEnd()"
+    ]
+  },
+  "uniform_noclamp": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingTests/uniformClampsRounding()"
+    ]
+  },
+  "uniform_noprecondition": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingExitTests/emptyInterval()",
+      "SamplingExitTests/infiniteInterval()"
+    ]
+  },
+  "integer_modulo": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/integerInRange()",
+      "SamplingTests/rejection()",
+      "SamplingTests/rejectionBelowWidth()"
+    ]
+  },
+  "closed_width": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleFrequencies()",
+      "SamplingTests/closedRange()",
+      "SamplingTests/shuffleDeckReference()",
+      "SamplingTests/shuffleReference()",
+      "SamplingTests/shuffleRejects()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "bernoulli_inclusive": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingTests/bernoulliEnds()"
+    ]
+  },
+  "bernoulli_noprecondition": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingExitTests/negativeProbability()",
+      "SamplingExitTests/probabilityAboveOne()"
+    ]
+  },
+  "offset_nothreshold": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/integerInRange()",
+      "SamplingTests/rejection()",
+      "SamplingTests/rejectionBelowWidth()",
+      "SamplingTests/shuffleRejects()"
+    ]
+  },
+  "offset_neverrejects": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/integerInRange()",
+      "SamplingTests/rejection()",
+      "SamplingTests/rejectionBelowWidth()",
+      "SamplingTests/shuffleRejects()"
+    ]
+  },
+  "shuffle_drawsatzero": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleReference()",
+      "SamplingTests/shuffleDeckReference()",
+      "SamplingTests/shuffleIsFisherYates()",
+      "SamplingTests/shuffleReference()",
+      "SamplingTests/shuffleTwo()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "shuffle_noswap": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleFrequencies()",
+      "SamplingPropertyTests/shuffleReference()",
+      "SamplingTests/shuffleDeckReference()",
+      "SamplingTests/shuffleIsFisherYates()",
+      "SamplingTests/shuffleReference()",
+      "SamplingTests/shuffleRejects()",
+      "SamplingTests/shuffleTwo()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "shuffle_nostep": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleFrequencies()",
+      "SamplingPropertyTests/shuffleReference()",
+      "SamplingTests/shuffleDeckReference()",
+      "SamplingTests/shuffleIsFisherYates()",
+      "SamplingTests/shuffleReference()",
+      "SamplingTests/shuffleRejects()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "shuffle_fromend": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleFrequencies()",
+      "SamplingPropertyTests/shuffleReference()",
+      "SamplingTests/shuffleDeckReference()",
+      "SamplingTests/shuffleIsFisherYates()",
+      "SamplingTests/shuffleReference()",
+      "SamplingTests/shuffleRejects()",
+      "SamplingTests/shuffleTwo()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "shuffle_sattolo": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleFrequencies()",
+      "SamplingPropertyTests/shuffleReference()",
+      "SamplingTests/shuffleDeckReference()",
+      "SamplingTests/shuffleIsFisherYates()",
+      "SamplingTests/shuffleReference()",
+      "SamplingTests/shuffleRejects()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "shuffled_unshuffled": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/shuffleFrequencies()",
+      "SamplingPropertyTests/shuffledReference()",
+      "SamplingTests/shuffledReference()"
+    ]
+  },
+  "element_drawsonempty": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/elementReference()",
+      "SamplingTests/elementEmpty()"
+    ]
+  },
+  "element_fromend": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/elementReference()",
+      "SamplingTests/elementOffsets()",
+      "SamplingTests/elementReference()"
+    ]
+  },
+  "element_neverlast": {
+    "//Tests/SamplingTests:SamplingTests": [
+      "SamplingPropertyTests/elementReference()",
+      "SamplingTests/elementOffsets()",
+      "SamplingTests/elementReference()"
+    ]
+  }
+}

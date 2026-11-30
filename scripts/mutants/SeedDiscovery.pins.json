@@ -1,0 +1,74 @@
+{
+  "first_returnslast": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "SeedSearchPropertyTests/agreeWithScan()",
+      "SeedSearchTests/bounds()",
+      "SeedSearchTests/firstMatch()",
+      "SeedSearchTests/stopsAtMatch()"
+    ]
+  },
+  "first_skipsfirst": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "SeedSearchPropertyTests/agreeWithScan()",
+      "SeedSearchTests/bounds()",
+      "SeedSearchTests/stopsAtMatch()"
+    ]
+  },
+  "count_bytwo": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "SeedSearchPropertyTests/agreeWithScan()",
+      "SeedSearchTests/count()"
+    ]
+  },
+  "concurrent_noworkerprecondition": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchExitTests/zeroWorkers()"
+    ]
+  },
+  "concurrent_nobatchprecondition": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchExitTests/zeroBatchSize()"
+    ]
+  },
+  "concurrent_laterbatchwins": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "SeedSearchPropertyTests/agreeWithScan()"
+    ]
+  },
+  "concurrent_keepsstarting": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchTests/laterBatchesSkipped()"
+    ]
+  },
+  "concurrent_firstskipslast": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchTests/batchAtTopOfSeedSpace()",
+      "ConcurrentSeedSearchTests/earliestBatchWins()",
+      "ConcurrentSeedSearchTests/lastSeed()",
+      "ConcurrentSeedSearchTests/laterBatchesSkipped()",
+      "ConcurrentSeedSearchTests/minimalConfiguration()",
+      "ConcurrentSeedSearchTests/oversizedBatch()",
+      "ConcurrentSeedSearchTests/topOfSeedSpace()",
+      "SeedSearchPropertyTests/agreeWithScan()"
+    ]
+  },
+  "concurrent_countdrops": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchTests/batchAtTopOfSeedSpace()",
+      "ConcurrentSeedSearchTests/count()",
+      "ConcurrentSeedSearchTests/topOfSeedSpace()",
+      "SeedSearchPropertyTests/agreeWithScan()"
+    ]
+  },
+  "batches_lookaheadignores": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchTests/laterBatchesSkipped()"
+    ]
+  },
+  "batches_noindex": {
+    "//Tests/SeedDiscoveryTests:SeedDiscoveryTests": [
+      "ConcurrentSeedSearchTests/earliestBatchWins()",
+      "SeedSearchPropertyTests/agreeWithScan()"
+    ]
+  }
+}

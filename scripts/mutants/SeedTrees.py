@@ -26,7 +26,8 @@ MUTANTS = [
     Mutant("tree_pathreversed", T, "return keys.reversed()", "return keys", mode="stmt"),
     Mutant("tree_descriptionnoseed", T, '"/" + path.map(\\.description).joined(separator: "/") + " (seed \\(seed))"', '"/" + path.map(\\.description).joined(separator: "/")'),
     Mutant("tree_generatorroot", T, "Xoroshiro128Plus(seed: seed)", "Xoroshiro128Plus(seed: root)"),
-    Mutant("tree_derivenostep", T, "var generator = SplitMix64(seed: value)\n        return generator.next()", "return value", mode="stmt"),
+    # An expr mutant: mutate.py refuses a stmt mutant whose old starts with a declaration.
+    Mutant("tree_derivenostep", T, "generator.next()", "value"),
     Mutant("fit_nooverride", F, "return seed.map { overriding(path, with: $0) }", "return seed.map { _ in self }", mode="stmt", nth=0),
     Mutant("fit_predicateseesoriginal", F, "try predicate(overriding(path, with: seed))", "try predicate(self)"),
 ]

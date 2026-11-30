@@ -1,0 +1,292 @@
+{
+  "log_negativezero": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "FdlibmTests/specialValues()"
+    ]
+  },
+  "log_infinity": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableMathSpecialValues()",
+      "FdlibmTests/specialValues()"
+    ]
+  },
+  "log_noreduce": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/gamma(_:)",
+      "DistributionsMomentTests/poisson(_:)",
+      "DistributionsPropertyTests/logGamma()",
+      "DistributionsPropertyTests/logGammaSmall()",
+      "DistributionsPropertyTests/portableMath()",
+      "DistributionsPropertyTests/portableMathSpecialValues()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "DistributionsTests/poissonLargeMeanReference()",
+      "FdlibmTests/logBits(input:expected:)"
+    ]
+  },
+  "log_nolow": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/logGamma()",
+      "DistributionsPropertyTests/logGammaSmall()",
+      "DistributionsPropertyTests/portableMath()",
+      "DistributionsPropertyTests/portableMathSpecialValues()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "FdlibmTests/logBits(input:expected:)"
+    ]
+  },
+  "log_nosubnormal": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableMathSpecialValues()",
+      "FdlibmTests/logBits(input:expected:)"
+    ]
+  },
+  "log1p_nocorrection": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/log1pCorrection()",
+      "FdlibmTests/log1pBits(input:expected:)"
+    ]
+  },
+  "exp_truncates": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableMath()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "DistributionsTests/logNormalReference()",
+      "FdlibmTests/expBits(input:expected:)"
+    ]
+  },
+  "exp_shortpoly": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableMath()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "DistributionsTests/logNormalReference()",
+      "FdlibmTests/expBits(input:expected:)"
+    ]
+  },
+  "scalbn_subnormal_scale": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableMath()",
+      "DistributionsPropertyTests/portableMathSpecialValues()",
+      "FdlibmTests/expBits(input:expected:)"
+    ]
+  },
+  "cospi_floor": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableCosine()",
+      "DistributionsTests/gammaReference()",
+      "DistributionsTests/logNormalReference()",
+      "DistributionsTests/normalReference()"
+    ]
+  },
+  "cospi_quadrant": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableCosine()",
+      "DistributionsTests/gammaScale()"
+    ]
+  },
+  "cos_shortpoly": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableCosine()",
+      "DistributionsTests/gammaReference()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "DistributionsTests/logNormalReference()",
+      "DistributionsTests/logNormalShifted()",
+      "DistributionsTests/normalReference()"
+    ]
+  },
+  "sin_shortpoly": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/portableCosine()",
+      "DistributionsTests/gammaReference()"
+    ]
+  },
+  "normal_halfangle": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/gammaReference()",
+      "DistributionsTests/gammaScale()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "DistributionsTests/logNormalReference()",
+      "DistributionsTests/logNormalShifted()",
+      "DistributionsTests/normalAngle()",
+      "DistributionsTests/normalReference()"
+    ]
+  },
+  "normal_radius": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/gamma(_:)",
+      "DistributionsMomentTests/logNormal()",
+      "DistributionsMomentTests/normal(_:)",
+      "DistributionsTests/gammaReference()",
+      "DistributionsTests/gammaScale()",
+      "DistributionsTests/gammaSmallShapeReference()",
+      "DistributionsTests/logNormalReference()",
+      "DistributionsTests/logNormalShifted()",
+      "DistributionsTests/normalAngle()",
+      "DistributionsTests/normalReference()"
+    ]
+  },
+  "normal_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/normalInfiniteMean()",
+      "DistributionsExitTests/normalNegativeDeviation()"
+    ]
+  },
+  "lognormal_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/logNormalNaN()"
+    ]
+  },
+  "lognormal_noexp": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/logNormal()",
+      "DistributionsPropertyTests/nonnegativeSupport()",
+      "DistributionsTests/logNormalReference()",
+      "DistributionsTests/logNormalShifted()"
+    ]
+  },
+  "exponential_logu": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/exponentialLargest()",
+      "DistributionsTests/exponentialReference()",
+      "DistributionsTests/exponentialZero()"
+    ]
+  },
+  "exponential_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/exponentialInfiniteMean()",
+      "DistributionsExitTests/exponentialZeroMean()"
+    ]
+  },
+  "triangular_noclamp": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/triangularClampsRounding()"
+    ]
+  },
+  "triangular_unscaled": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/triangularOverflowingWidth()"
+    ]
+  },
+  "triangular_modeabove": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsCheckedTests/triangular()",
+      "DistributionsExitTests/triangularModeOutside()"
+    ]
+  },
+  "triangular_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/triangularEqualBounds()",
+      "DistributionsExitTests/triangularInfiniteBound()",
+      "DistributionsExitTests/triangularModeOutside()"
+    ]
+  },
+  "gamma_third": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/gamma(_:)",
+      "DistributionsTests/gammaReference()",
+      "DistributionsTests/gammaScale()",
+      "DistributionsTests/gammaSmallShapeReference()"
+    ]
+  },
+  "gamma_alwaysboost": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/gamma(_:)",
+      "DistributionsTests/gammaReference()",
+      "DistributionsTests/gammaScale()"
+    ]
+  },
+  "gamma_nologv": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/gamma(_:)",
+      "DistributionsTests/gammaReference()"
+    ]
+  },
+  "gamma_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/gammaNegativeScale()",
+      "DistributionsExitTests/gammaZeroShape()"
+    ]
+  },
+  "poisson_zero_draws": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/poissonZero()"
+    ]
+  },
+  "poisson_threshold": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/poissonLargeMeanReference()"
+    ]
+  },
+  "ptrs_offset": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/poissonLargeMeanReference()"
+    ]
+  },
+  "ptrs_loggamma": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/poisson(_:)",
+      "DistributionsTests/poissonLargeMeanReference()"
+    ]
+  },
+  "loggamma_noshift": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsPropertyTests/logGammaSmall()"
+    ]
+  },
+  "loggamma_series": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/poisson(_:)",
+      "DistributionsPropertyTests/logGamma()",
+      "DistributionsPropertyTests/logGammaSmall()",
+      "DistributionsTests/poissonLargeMeanReference()"
+    ]
+  },
+  "poisson_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/poissonMeanTooLarge()",
+      "DistributionsExitTests/poissonNegativeMean()"
+    ]
+  },
+  "geometric_logp": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/geometric()",
+      "DistributionsTests/geometricCertain()",
+      "DistributionsTests/geometricReference()",
+      "DistributionsTests/geometricSaturates()"
+    ]
+  },
+  "geometric_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/geometricAboveOne()",
+      "DistributionsExitTests/geometricZero()"
+    ]
+  },
+  "choice_unnormalized": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsTests/weightedChoiceHugeWeights()"
+    ]
+  },
+  "choice_keepszero": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsCheckedTests/weightedChoice()",
+      "DistributionsTests/weightedChoiceZeroWeight()"
+    ]
+  },
+  "choice_search": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsMomentTests/weightedChoice()",
+      "DistributionsPropertyTests/weightedChoiceLinearScan()",
+      "DistributionsTests/weightedChoiceReference()"
+    ]
+  },
+  "choice_noprecondition": {
+    "//Tests/DistributionsTests:DistributionsTests": [
+      "DistributionsExitTests/weightedChoiceAllZero()",
+      "DistributionsExitTests/weightedChoiceInfinite()",
+      "DistributionsExitTests/weightedChoiceNegative()"
+    ]
+  },
+  "tree_sample_fresh": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeTests/samplingDistribution()"
+    ]
+  }
+}

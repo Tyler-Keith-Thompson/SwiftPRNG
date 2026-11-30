@@ -1,0 +1,179 @@
+{
+  "key_indexconstant": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/reference()"
+    ]
+  },
+  "key_fnvbasis": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingRoot()",
+      "SeedTreeTests/reference()"
+    ]
+  },
+  "key_fnvprime": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingRoot()",
+      "SeedTreeTests/reference()"
+    ]
+  },
+  "key_namesunmixed": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingRoot()",
+      "SeedTreeTests/reference()"
+    ]
+  },
+  "key_indexorder": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedKeyTests/ordering()"
+    ]
+  },
+  "key_nameorder": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedKeyTests/ordering()"
+    ]
+  },
+  "key_decodeall_names": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedKeyTests/codable()"
+    ]
+  },
+  "key_convertible_int": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedKeyTests/convertible()",
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/predicateSeesCandidate()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/distinctness()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingFromDescendant()",
+      "SeedTreeTests/overridingSeveral()",
+      "SeedTreeTests/reference()",
+      "SeedTreeTests/stepping()"
+    ]
+  },
+  "tree_subscript_dropslast": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingSeveral()",
+      "SeedTreeTests/reference()",
+      "SeedTreeTests/stepping()"
+    ]
+  },
+  "tree_rootoverride": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/fittingRoot()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/overridingRoot()"
+    ]
+  },
+  "tree_noderive": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/distinctness()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingRoot()",
+      "SeedTreeTests/reference()"
+    ]
+  },
+  "tree_overrideignored": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/predicateSeesCandidate()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingFromDescendant()",
+      "SeedTreeTests/overridingSeveral()"
+    ]
+  },
+  "tree_overridefromnode": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/predicateSeesCandidate()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreeTests/overridingFromDescendant()"
+    ]
+  },
+  "tree_equalityignoresoverrides": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeTests/equality()"
+    ]
+  },
+  "tree_pathreversed": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/stepping()"
+    ]
+  },
+  "tree_descriptionnoseed": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeTests/description()"
+    ]
+  },
+  "tree_generatorroot": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreeTests/generators()"
+    ]
+  },
+  "tree_derivenostep": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/concurrent()",
+      "SeedTreeFittingTests/sequential()",
+      "SeedTreePropertyTests/derivation()",
+      "SeedTreeTests/description()",
+      "SeedTreeTests/distinctness()",
+      "SeedTreeTests/overriding()",
+      "SeedTreeTests/overridingRoot()",
+      "SeedTreeTests/reference()"
+    ]
+  },
+  "fit_nooverride": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/fittingRoot()",
+      "SeedTreeFittingTests/predicateSeesCandidate()",
+      "SeedTreeFittingTests/sequential()"
+    ]
+  },
+  "fit_predicateseesoriginal": {
+    "//Tests/SeedTreesTests:SeedTreesTests": [
+      "SeedTreeFittingTests/fitsCompose()",
+      "SeedTreeFittingTests/fittingRoot()",
+      "SeedTreeFittingTests/predicateSeesCandidate()",
+      "SeedTreeFittingTests/sequential()"
+    ]
+  }
+}

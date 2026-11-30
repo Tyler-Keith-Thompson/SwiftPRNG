@@ -1,0 +1,241 @@
+{
+  "splitmix_nogolden": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/splitMixReference()",
+      "SplitMix64Tests/reference()",
+      "SplitMix64Tests/zeroSeed()",
+      "Xoroshiro128PlusTests/encoding()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/referenceSeedOne()"
+    ]
+  },
+  "splitmix_lastshift": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/splitMixReference()",
+      "SplitMix64Tests/reference()",
+      "SplitMix64Tests/zeroSeed()",
+      "Xoroshiro128PlusTests/encoding()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/referenceSeedOne()"
+    ]
+  },
+  "splitmix_shift30": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/splitMixReference()",
+      "SplitMix64Tests/reference()",
+      "SplitMix64Tests/zeroSeed()",
+      "Xoroshiro128PlusTests/encoding()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/referenceSeedOne()"
+    ]
+  },
+  "splitmix_nostate": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/splitMixReference()",
+      "SplitMix64Tests/hashing()",
+      "SplitMix64Tests/reference()",
+      "SplitMix64Tests/wrapsAtMaximum()",
+      "SplitMix64Tests/zeroSeed()",
+      "Xoroshiro128PlusTests/encoding()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/referenceSeedOne()"
+    ]
+  },
+  "xoroshiro_seedonce": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/xoroshiroSeeding()",
+      "Xoroshiro128PlusTests/encoding()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()",
+      "Xoroshiro128PlusTests/seeding()"
+    ]
+  },
+  "xoroshiro_xoroutput": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/xoroshiroSeeding()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()",
+      "Xoroshiro128PlusTests/seeding()"
+    ]
+  },
+  "xoroshiro_rot36": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()"
+    ]
+  },
+  "xoroshiro_rot55": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()"
+    ]
+  },
+  "xoroshiro_shift14": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/longJump()",
+      "Xoroshiro128PlusTests/reference()",
+      "Xoroshiro128PlusTests/referenceSeedOne()"
+    ]
+  },
+  "xoroshiro_jumpconstant": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/jump()"
+    ]
+  },
+  "xoroshiro_longjumpconstant": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/longJump()"
+    ]
+  },
+  "xoroshiro_jumpnostep": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/jumpsCompose()",
+      "Xoroshiro128PlusTests/jump()",
+      "Xoroshiro128PlusTests/jumpedStreamsDiffer()",
+      "Xoroshiro128PlusTests/longJump()"
+    ]
+  },
+  "xoroshiro_jumpedinplace": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/jumpsCompose()",
+      "Xoroshiro128PlusTests/jumpedSpellings()"
+    ]
+  },
+  "xoroshiro_longjumpedinplace": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/jumpedSpellings()"
+    ]
+  },
+  "xoroshiro_decodezero": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/decodingRejectsBadState()"
+    ]
+  },
+  "xoroshiro_decodecount": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoroshiro128PlusTests/decodingRejectsBadState()"
+    ]
+  },
+  "xoroshiro_encodeswap": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/codableRoundTrip()",
+      "Xoroshiro128PlusTests/codable()",
+      "Xoroshiro128PlusTests/encoding()"
+    ]
+  },
+  "xoshiro_seedthree": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/seeding()"
+    ]
+  },
+  "xoshiro_scale5": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/xoshiroSeeding()",
+      "Xoshiro256StarStarTests/decodingAcceptsSomeZeros()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/referenceSeedOne()"
+    ]
+  },
+  "xoshiro_scale9": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/xoshiroSeeding()",
+      "Xoshiro256StarStarTests/decodingAcceptsSomeZeros()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()",
+      "Xoshiro256StarStarTests/referenceSeedOne()"
+    ]
+  },
+  "xoshiro_shift17": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()"
+    ]
+  },
+  "xoshiro_rot45": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()"
+    ]
+  },
+  "xoshiro_noshift": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/longJump()",
+      "Xoshiro256StarStarTests/reference()"
+    ]
+  },
+  "xoshiro_jumpconstant": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/jump()"
+    ]
+  },
+  "xoshiro_longjumpconstant": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/longJump()"
+    ]
+  },
+  "xoshiro_jumpnostep": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/jumpsCompose()",
+      "Xoshiro256StarStarTests/jump()",
+      "Xoshiro256StarStarTests/jumpedStreamsDiffer()",
+      "Xoshiro256StarStarTests/longJump()"
+    ]
+  },
+  "xoshiro_jumpedinplace": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "GeneratorPropertyTests/jumpsCompose()",
+      "Xoshiro256StarStarTests/jumpedSpellings()"
+    ]
+  },
+  "xoshiro_decodezero": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/decodingRejectsBadState()"
+    ]
+  },
+  "xoshiro_decodecount": {
+    "//Tests/GeneratorsTests:GeneratorsTests": [
+      "Xoshiro256StarStarTests/decodingRejectsBadState()"
+    ]
+  }
+}
